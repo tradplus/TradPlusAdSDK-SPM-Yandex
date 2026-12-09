@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.18.0")
+            .exact("15.19.0")
         ),
         .package(
             url: "https://github.com/yandexmobile/yandex-ads-sdk-ios",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPYandexAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Yandex/releases/download/15.18.0/TPYandexAdapter-15.18.0.xcframework.zip",
-            checksum: "af41447a67601e230efc6b2372a5cb96e279b0da651341548ce92b8fc1f6c239"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Yandex/releases/download/15.19.0/TPYandexAdapter-15.19.0.xcframework.zip",
+            checksum: "6d18689a1b27b2fe9544ae1fec51b70baeeb76e8f0735d4a2de4c952a750f83a"
         ),
     ]
 )
